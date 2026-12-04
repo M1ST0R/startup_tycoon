@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '..');
-const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+const read = file => fs.readFileSync(path.join(root, 'public', file), 'utf8');
 
 test('campaign setup has a centered Start button that remains outside the scroll area', () => {
   const html = read('index.html');

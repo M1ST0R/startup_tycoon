@@ -6,9 +6,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const css = fs.readFileSync(path.join(root, 'style.css'), 'utf8');
-const compactUI = fs.readFileSync(path.join(root, 'compact-ui.js'), 'utf8');
+const html = fs.readFileSync(path.join(root, 'public', 'index.html'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'public', 'style.css'), 'utf8');
+const compactUI = fs.readFileSync(path.join(root, 'public', 'compact-ui.js'), 'utf8');
 
 test('viewport and responsive breakpoints remain available for the complete interface', () => {
   assert.match(html, /name="viewport"[^>]*width=device-width[^>]*viewport-fit=cover/);

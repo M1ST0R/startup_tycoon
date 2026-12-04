@@ -5,13 +5,13 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { normalizeState } = require('../gamestate');
-const StartupSystem = require('../startup-system');
+const StartupSystem = require('../public/startup-system');
 
 const root = path.resolve(__dirname, '..');
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const css = fs.readFileSync(path.join(root, 'style.css'), 'utf8');
-const script = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
-const compactUI = fs.readFileSync(path.join(root, 'compact-ui.js'), 'utf8');
+const html = fs.readFileSync(path.join(root, 'public', 'index.html'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'public', 'style.css'), 'utf8');
+const script = fs.readFileSync(path.join(root, 'public', 'script.js'), 'utf8');
+const compactUI = fs.readFileSync(path.join(root, 'public', 'compact-ui.js'), 'utf8');
 const readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
 
 function baseSave(overrides = {}) {
