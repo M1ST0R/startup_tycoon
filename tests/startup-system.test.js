@@ -2,8 +2,8 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const EmployeeConfig = require('../employee-config');
-const StartupSystem = require('../startup-system');
+const EmployeeConfig = require('../public/employee-config');
+const StartupSystem = require('../public/startup-system');
 const { normalizeState } = require('../gamestate');
 
 function makeState(overrides = {}) {

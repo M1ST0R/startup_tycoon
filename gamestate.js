@@ -1,8 +1,8 @@
 'use strict';
-const { resolveIdentity } = require('./name-generator');
-const EmployeeConfig = require('./employee-config');
-const FinanceCrisis = require('./crisis');
-const StartupSystem = require('./startup-system');
+const { resolveIdentity } = require('./public/name-generator');
+const EmployeeConfig = require('./public/employee-config');
+const FinanceCrisis = require('./public/crisis');
+const StartupSystem = require('./public/startup-system');
 /* Серверная проверка сохранения: структура и допустимые диапазоны.
    Сервер не пересчитывает игру, он лишь не даёт сохранить мусор и слишком большие данные. */
 
